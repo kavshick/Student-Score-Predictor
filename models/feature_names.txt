@@ -1,0 +1,1 @@
+study_hours,attendance_rate,current_gpa,sleep_hours,extracurricular_hours,stress_level,family_support,part_time_job_hours,academic_balance,stress_management,support_efficiency,gpa_momentum,wellness_score
